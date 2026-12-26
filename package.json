@@ -42,5 +42,9 @@
     "tailwindcss": "^3.4.16",
     "typescript": "^5.6.3",
     "vitest": "^2.1.8"
+  },
+  "allowScripts": {
+    "core-js@3.51.0": true,
+    "esbuild@0.21.5": true
   }
 }
